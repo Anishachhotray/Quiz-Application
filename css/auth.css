@@ -1,0 +1,38 @@
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+
+.link {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.link a {
+    text-decoration: none;
+    color: #667eea;
+    font-size: 0.9rem;
+}
+
+.link a:hover {
+    text-decoration: underline;
+}
+
+
+@media (max-width: 480px) {
+
+    input {
+        padding: 14px;
+        font-size: 1.05rem;
+    }
+
+    .link a {
+        font-size: 1rem;
+    }
+}

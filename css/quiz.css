@@ -1,0 +1,48 @@
+
+#question {
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+
+.option {
+    background: #f1f1f1;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: 0.2s ease;
+}
+
+.option:hover {
+    background: #e2e2e2;
+}
+
+.option:active {
+    transform: scale(0.97);
+}
+
+
+.progress {
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+
+@media (max-width: 480px) {
+
+    #question {
+        font-size: 1.1rem;
+    }
+
+    .option {
+        padding: 14px;
+        font-size: 1.05rem;
+    }
+
+    .progress {
+        font-size: 0.85rem;
+    }
+}
